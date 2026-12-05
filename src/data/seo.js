@@ -1,6 +1,6 @@
 import { getProjectById, projects } from "./projects.js";
 
-export const SITE_URL = "http://localhost:5173";
+export const SITE_URL = "https://portfolio-website-classmate.pages.dev";
 export const SITE_NAME = "ZHI HUI Portfolio";
 
 const defaultSeo = {

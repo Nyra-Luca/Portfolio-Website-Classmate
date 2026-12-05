@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-
+Sitemap: https://portfolio-website-classmate.pages.dev/sitemap.xml
